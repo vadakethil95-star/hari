@@ -1,0 +1,258 @@
+body{
+    background-color: #e5b0b0;
+}
+i{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.logsign{
+    margin-left: 560px;
+}
+.loc{
+    margin-left: 430px;
+    position: absolute;
+}
+.ca{
+    margin-left: 40px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.logotext{
+    font-family: "Brush Script MT", cursive;
+    font-size: x-large;
+    text-align: center;
+}
+.box{
+    width: 100%;
+    height: 190px;
+    background-color: #d67682;
+    
+}
+.ym{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    padding: 29px;
+    margin: 0;
+    padding-left: 63px;
+    font-size: 30px;
+    color: rgb(248, 214, 214);
+}
+.ic{
+    font-family: "Brush Script MT", cursive;
+    margin-top: -12px;
+    color: aliceblue;
+    padding-left: 63px;
+    font-size: 46px;
+
+}
+.round{
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background-image: url(mainIm.jpg);
+    background-size: contain;
+    margin-left: 770px;
+    margin-top: -286px;
+
+}
+button{
+    background-color: #b94652;
+    color: aliceblue;
+    border: none;
+    width: 100px;
+    height: 50px;
+    border-radius: 28px;
+    margin-left: 52px;
+}
+.store{
+    background-color: aliceblue;
+    border: none;
+    height: 600px;
+    width: auto;
+}
+.st{
+    color: black;
+    font-family: "Brush Script MT", cursive;
+    font-size: 50px;
+    text-align: center;
+}
+.pi{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+#pic{
+    border-radius: 50%;
+    width:200px;
+    height:200px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+#pi{
+    border-radius: 50%;
+    width:200px;
+    height:200px;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+#p{
+    border-radius: 50%;
+    width:200px;
+    height:200px;
+    margin-left: 60px;
+    margin-top: 60px;
+}
+#c{
+    border-radius: 50%;
+    width:200px;
+    height:200px;
+    margin-left: 80px;
+    margin-top: 80px;
+}
+#b{
+    border-radius: 50%;
+    width:200px;
+    height:200px;
+    margin-left: 80px;
+    margin-top: 100px;
+}
+#n{
+    margin-left: 120px;
+}
+#m{
+    margin-left: 370px;
+    margin-top: -40px;
+}
+#z{
+    margin-top: -35px;
+    margin-left: 630px;
+}
+#y{
+    margin-top: -30px;
+    margin-left: 900px;
+}
+#x{
+    margin-top: -30px;
+    margin-left: 1200px;
+}
+.about{
+    background-image: url(ice.jpg);
+    height: 420px;
+}
+#green{
+    width: 600px;
+    height: 400px;
+    margin-left: -80px;
+}
+#va{
+    width: 600px;
+    height: 400px;
+    margin-left: -300px;
+}
+#wi{
+    width: 600px;
+    height: 400px;
+    margin-left: -300px;
+}
+#yellow{
+    width: 600px;
+    height: 400px;
+    margin-left: -400px;
+}
+#brown{
+    width: 600px;
+    height: 400px;
+    margin-left: -900px;
+}
+.para{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    margin-top: -19px;
+}
+.ame{
+    background-color: #e5b0b0;
+    text-align: center;
+    
+}
+.f-parent{
+    display: flex;
+
+}
+.f-box{
+    width: 260px;
+    height: 300px;
+ 
+}
+.cbox-parent{
+    background-image: url('bgggg.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    display: flex;
+}
+.cbox{
+    width: 250px;
+    height: 500px;
+    
+}
+.am-box-parent{
+    width:  100%;
+    height: auto;
+    background-color: #ecb4bb;
+    display: flex;
+    gap: 8px;
+
+    
+}
+.ambox{
+    margin-left: 60px;
+    margin-right: 60px;
+
+    width: 200px;
+    height: 200px;
+    
+}
+.r-ro{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #93242f;
+    margin-left: auto;
+    margin-right: auto;
+}
+.gal-par{
+    width: 100%;
+    height: 500px;
+    background-color: white;
+    margin-top: 810px;
+}
+.gal-parent{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    gap: 8px;
+    
+}
+.galbo{
+    width: 380px;
+    height: 200px;
+    background-color: antiquewhite;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 19px;
+}
+.foot-para{
+    width: 100%;
+    height: 400px;
+    background-color: #ffffff;
+    display: flex;
+}
+.foot{
+    width: 300px;
+    height: 300px;
+  
+    padding: 19px;
+}
